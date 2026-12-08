@@ -1,0 +1,11 @@
+# Latur Care - Smart Hospital Management System v1.0.0
+# Python 3.10 - 3.13 (64-bit) recommended. Tested with Python 3.12.
+# Install with INSTALL.bat, or:  python -m pip install -r requirements.txt
+#
+# sqlite3 and tkinter are part of the standard Python installer (no extra
+# database software is needed).
+
+ttkbootstrap==1.10.1      # modern themed Tkinter widgets (version pinned: tested)
+Pillow>=10.4              # images, logo and icons
+reportlab>=4.1            # PDF invoices and reports
+matplotlib>=3.8           # dashboard and report charts
